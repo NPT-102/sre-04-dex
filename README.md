@@ -1,3 +1,20 @@
+# SpeedRunEthereum 04 · Build a DEX
+
+[Build a DEX](https://speedrunethereum.com/challenge/dex) sử dụng Balloons (BAL) và ETH thử nghiệm. Hợp đồng [DEX.sol](packages/hardhat/contracts/DEX.sol) tính giá dựa trên dự trữ, thu phí hoán đổi 0,3% và theo dõi phần thanh khoản của từng ví.
+
+## Chạy trên máy
+
+Chạy `yarn install`, chọn `chains.hardhat` trong `packages/nextjs/scaffold.config.ts`. Mở ba terminal riêng, chạy `yarn chain`, `yarn deploy` và `yarn start`. Chạy `yarn test` để kiểm tra.
+
+Trên Hardhat, quỹ ban đầu có 5 ETH và 5 BAL. Trên Ethereum Sepolia, dùng 0,005 ETH thử nghiệm và 5 BAL. Tỷ giá giữa hai mạng vì vậy khác nhau. Các số dưới đây chỉ dùng khi thử trên Hardhat.
+
+1. Vào /dex và dùng Faucet hai lần. Nhập 1.5 vào ethToToken, nhấn Send để đổi ETH lấy BAL.
+2. Sao chép địa chỉ DEX. Trong Balloons, dán địa chỉ đó vào Address Spender, nhập 2 vào Amount, nhấn Send để cấp quyền.
+3. Đổi 1 BAL sang ETH bằng tokenToETH. Thêm thanh khoản với 0.05 ETH qua Deposit rồi rút 0.02 đơn vị thanh khoản bằng Withdraw.
+4. Mở /events để kiểm tra giá trị thực của cả bốn giao dịch. Sau mỗi lượt, dự trữ thay đổi nên kết quả có thể khác lần trước.
+
+---
+
 # 🏗 Scaffold-ETH 2
 
 <h4 align="center">
