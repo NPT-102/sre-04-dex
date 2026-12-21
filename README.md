@@ -625,3 +625,6 @@ To know more about its features, check out our [website](https://scaffoldeth.io)
 We welcome contributions to Scaffold-ETH 2!
 
 Please see [CONTRIBUTING.MD](https://github.com/scaffold-eth/scaffold-eth-2/blob/main/CONTRIBUTING.md) for more information and guidelines for contributing to Scaffold-ETH 2.
+## Sepolia
+
+[DEX](https://sepolia.etherscan.io/address/0x0d9db052a4b81d300e2864385a8782db6f00bb68#code) · [Balloons](https://sepolia.etherscan.io/address/0xad1435a7acac9de82aead9221de9c6d083f23c7e#code)
